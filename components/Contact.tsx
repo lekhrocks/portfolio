@@ -105,10 +105,10 @@ export default function Contact() {
             <div className="panel p-5">
               <div className="mono-label mb-2">availability</div>
               <p className="text-xs text-slate-400 leading-relaxed">
-                Currently serving notice. Looking for{" "}
+                Open to{" "}
                 <span className="text-white">Senior / Staff backend</span> roles —
                 Java, Spring Boot, Kafka, React, distributed systems. Open to remote
-                or Pune / Bengaluru.
+                or relocation anywhere in the world.
               </p>
             </div>
 
