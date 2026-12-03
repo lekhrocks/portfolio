@@ -70,7 +70,7 @@ export default function About() {
             <div className="mono-label mb-3">summary.md</div>
             <p className="text-slate-300 text-sm leading-relaxed">
               I&apos;m a Software Engineer with{" "}
-              <span className="text-white font-medium">5+ years</span> building and scaling
+              <span className="text-white font-medium">6+ years</span> building and scaling
               high-throughput distributed systems in{" "}
               <span className="text-[var(--accent)]">payments, SaaS, and retail-tech</span>.
             </p>

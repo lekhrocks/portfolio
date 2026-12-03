@@ -45,7 +45,7 @@ const METRICS = [
   { label: "Kafka throughput",value: "4×",     sub: "billing pipeline" },
   { label: "SLA achieved",    value: "99.9%",  sub: "appdirect prod" },
   { label: "LeetCode solved", value: "729+",   sub: "@lekh_nith" },
-  { label: "Years shipping",  value: "5+",     sub: "since 2020" },
+  { label: "Years shipping",  value: "6+",     sub: "since 2020" },
 ];
 
 const RECENT_ACTIVITY = [
@@ -95,7 +95,7 @@ export default function Hero() {
               <span className="text-[var(--accent)]">kumar</span>
             </h1>
             <p className="text-slate-400 text-sm sm:text-base mt-3 max-w-xl leading-relaxed">
-              Backend Software Engineer. 5+ years owning high-throughput distributed
+              Backend Software Engineer. 6+ years owning high-throughput distributed
               systems in payments &amp; SaaS. Hands-on with React when the UI is the
               bottleneck.
             </p>

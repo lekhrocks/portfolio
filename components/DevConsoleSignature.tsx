@@ -19,7 +19,7 @@ export default function DevConsoleSignature() {
  / /__/ -_) /  '_// __ \\/ __/ _ \`/ __ /
 /____/\\__/_/_/\\_\\/_/ /_/_/  \\_,_/\\_,_/
                                             
-%cBackend Software Engineer · Distributed Systems · 5+ yrs
+%cBackend Software Engineer · Distributed Systems · 6+ yrs
 `;
 
     const styles = [

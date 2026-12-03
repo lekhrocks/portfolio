@@ -112,7 +112,7 @@ export default function LiveStats() {
           <Tile
             icon={<Code2 size={11} className="text-purple-400" />}
             label="years shipping"
-            value={String(stats?.experience.yearsTotal ?? 5)}
+            value={String(stats?.experience.yearsTotal ?? 6)}
             sub="distributed systems · payments · saas"
           />
         </div>

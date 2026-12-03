@@ -145,7 +145,7 @@ export default async function OpenGraphImage() {
               lineHeight: 1.2,
             }}
           >
-            Backend Software Engineer · Distributed Systems · 5+ yrs
+            Backend Software Engineer · Distributed Systems · 6+ yrs
           </div>
           <div style={{ display: "flex", gap: 12, marginTop: 8 }}>
             {["Java", "Spring Boot", "Kafka", "Microservices", "React"].map((t) => (
@@ -180,7 +180,7 @@ export default async function OpenGraphImage() {
             { v: "10K+", l: "RPS sustained" },
             { v: "99.9%", l: "SLA achieved" },
             { v: "729+", l: "LeetCode solved" },
-            { v: "5+", l: "Years experience" },
+            { v: "6+", l: "Years experience" },
           ].map((s) => (
             <div key={s.l} style={{ display: "flex", flexDirection: "column", gap: 4 }}>
               <div
